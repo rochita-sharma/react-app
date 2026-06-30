@@ -1,0 +1,25 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "This is a react app",
+  "keywords": [
+    "react"
+  ],
+  "homepage": "https://github.com/rochita-sharma/react-app#readme",
+  "bugs": {
+    "url": "https://github.com/rochita-sharma/react-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rochita-sharma/react-app.git"
+  },
+  "license": "ISC",
+  "author": "Rochita Sharma",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
